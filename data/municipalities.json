@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Pagadian City", "province": "Zamboanga del Sur", "admissions": 40, "discharges": 35 },
+      "geometry": { "type": "Polygon", "coordinates": [[[122.1,7.1],[122.2,7.1],[122.2,7.2],[122.1,7.2],[122.1,7.1]]] }
+    }
+  ]
+}

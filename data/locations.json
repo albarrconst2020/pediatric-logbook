@@ -1,0 +1,280 @@
+{
+  "Zamboanga del Norte": {
+  "City of Dapitan": ["Aliguay","Antipolo","Aseniero","Ba-ao","Banbanan","Barcelona","Baylimango","Burgos","Canlucani","Carang","Dampalan","Daro","Diwa-an","Guimputlan","Hilltop","Ilaya","Larayan","Liyang","Maria Cristina","Maria Uray","Masidlakon","Napo","Opao","Oro","Owaon","Oyan","Polo","Potungan","San Francisco","San Nicolas","San Pedro","San Vicente","Sicayab-Bucana","Sigayan","Selinog","Sinonoc","Santo Niño","Sulangon","Tag-ulo","Taguilon","Kauswagan","Tamion"],
+  "Piñan": ["Adante","Bacuyong","Bagong Silang","Calican","Ubay","Del Pilar","Dilawa","Desin","Dionum","Lapu-lapu","Lower Gumay","Luzvilla","Poblacion North","Santa Fe","Segabe","Sikitan","Silano","Teresita","Tinaytayan","Upper Gumay","Villarico","Poblacion South","Polanco"],
+  "Labason": ["Antonino","Balas","Bobongan","Dansalan","Gabu","Immaculada","Kipit","La Union","Lapatan","Lawagan","Lawigan","Lopoc","Malintuboan","New Salvacion","Osukan","Patawag","San Isidro","Ubay","Gil Sanchez","Imelda"],
+  "Liloy": ["Banigan","Baybay","Cabangcalan","Candelaria","Causwagan","Communal","Compra","Fatima","Goaw","Goin","Kayok","Lamao","La Libertad","Panabang","Patawag","Punta","San Isidro","San Francisco","San Miguel","Santa Cruz","Santo Niño","Silucap","Tapican","Timan","Villa M. Tejero","Dela Paz","El Paraiso","Ganase","Mabuhay","Maigang","Malila","Mauswagon","New Bethlehem","Overview","San Roque","Villa Calixto Sudiacal","Canaan","Manukan","Dipane","Disakan","Gupot","Libuton","Linay","Lupasang","Mate","Poblacion","Saluyong","Serongan","Villaramos","Don Jose Aguirre","Lingatongan","Meses","Palaranan","Pangandao","Patagan","San Antonio","Upper Disakan","East Poblacion","Punta Blanca","Suisayan","Mutia","Alvenda","Buenasuerte","Diland","Diolen","Head Tipan","New Casul","Newland","New Siquijor","Paso Rio","Poblacion","San Miguel","Tinglan","Totongon","Tubac","Unidos","Santo Tomas"],
+  "Siayan": ["Balok","Datagan","Denoyan","Diongan","Domogok","Dumpilas","Gonayen","Guibo","Gunyan","Litolet","Macasing","Mangilay","Moyo","Pange","Paranglumba","Polayo","Sayaw","Seriac","Siayan Proper"],
+  "Sibuco": ["Balunokan","Muñoz","Suguilon","Sibuco","Anongan","Basak","Cawit-cawit","Dinulan","Jatian","Lakiki","Lambagoan","Limpapa","Lingayon","Lintangan","Litawan","Lunday","Malayal","Mantivo","Panganuran","Pangian","Paniran","Poblacion","Puliran","Santo Niño","Bongalao","Cabbunan","Culaguan","Cusipan","Kamarangan","Nala","Pasilnahut","Tangarak","Sibutad","Bagacay","Calilic","Calube","Kanim","Delapa","Libay","Magsaysay","Marapong","Minlasag","Oyan","Panganuran","Poblacion","Sawang","Sibuloc","Sinipay","Sipaloc","Sindangan","Bago","Binuangan","Bitoon","Dicoyong","Don Ricardo Macias","Dumalogdog","Inuman","La Concepcion","Lagag","Lapero","Mandih","Maras","Mawal","Misok","Motibot","Nato","Pangalalan","Piao","Poblacion","Siare","Talinga","Tinaplan","Tigbao","Titik","Bato","Bucana","Caluan","Calubian","Calatunan","Dagohoy","Datagan","Disud","Doña Josefa","Gampis","Goleo","Imelda","Joaquin Macias","Labakid","Santo Niño","Santo Rosario","Upper Nipaan","Benigno Aquino Jr.","Fatima","Balok","Bantayan","Dapaon","Datu Tangkilan","La Roche San Miguel","Lawis","Magsaysay","Nipaan","Upper Inuman"],
+  "Siocon": ["Balagunan","Andres Micubo Jr.","Bucana","Bulacan","Dionisio Riconalla","Candiz","Jose P. Brillantes, Sr.","Latabon","Mateo Francisco","Malipot","New Lituban","Pisawak","Poblacion","Santa Maria","Suhaile Arabi","Tibangao","S. Cabral","Datu Sailila","Makiang","Malambuhangin","Manaol","Matiag","Pangian","Siay","Tabayo","Tagaytay","Sirawai","Balatakan","Balonkan","Balubuan","Bitugan","Bongon","Catuyan","Culasian","Danganon","Doña Cecilia","Guban","Lagundi","Libucon","Lubok","Macuyon","Minanga","Motong","Napulan","Panabutan","Piacan","Piña","Pisa Puti","Pisa Itom","Saint Mary","San Nicolas","San Vicente","Pugos","Pula Bato","Pulang Lupa","San Roque","Sipakit","Sipawa","Sirawai Proper","Talabiga","Tapanayan","Tampilisan"],
+  "Jose Dalman": ["Cabong","Galingon","Lawaan","Molos","New Dapitan","Situbo","Poblacion","Balacbaan","Banbanan","Barili","Camul","Farmington","Lumbayao","Malila-t","Sandayong","Santo Niño","Tilubog","Tininggaan","Tubod","Znac"],
+  "Leon T. Postigo": ["Bacungan","Bogabongan","Delusom","Mangop","Manil","Mawal","Midatag","Nasibac","Rizon","Sipacong","Santa Maria","Talinga","Tinaplan","Tiniguiban","Tinuyop","Tiogan","Titik","Morob","Kalawit","Batayan","Botong","Concepcion","Daniel Maing","Fatima","Gatas","Kalawit","Marcelo","New Calamba","Palalian","Paraiso","Pianon","San Jose","Tugop*"]
+}
+,
+  "Zamboanga del Sur": {
+  "Aurora": ["Acad","Alang-alang","Alegria","Anonang","Bagong Mandaue","Bagong Maslog","Bagong Oslob","Bagong Pitogo","Baki","Balas","Balide","Balintawak","Bayabas","Bemposa","Cabilinan","Campo Uno","Ceboneg","Commonwealth","Gubaan","Inasagan","Inroad","Kahayagan East","Kahayagan West","Kauswagan","La Victoria","Lantungan","Libertad","Lintugop","Lubid","Maguikay","Mahayahay","Monte Alegre","Montela","Napo","Panaghiusa","Poblacion","Resthouse","Romarate","San Jose","San Juan","Sapa Loboc","Tagulalo","La Paz","Waterfall"],
+  "Bayog": ["Baking","Balukbahan","Balumbunan","Bantal","Bobuan","Camp Blessing","Canoayan","Conacon","Dagum","Damit","Datagan","Depase","Deporehan","Depore","Dimalinao","Dipili","Kahayagan","Kanipaan","Lamare","Liba","Matin-ao","Matun-og","Poblacion","Pulang Bato","Salawagan","Sigacad","Supon","San Isidro"],
+  "Dimataling": ["Bacayawan","Baha","Baluno","Binuay","Buburay","Grap","Kagawasan","Lalab","Libertad","Mahayag","Poblacion","Saloagan","Sugbay Uno","Sumpot","Tiniguangan","Tinggabulong","Tipangi","Balanagan","Josefina","Magahis","Mercedes","San Roque","Sumbato","Upper Ludiong"],
+  "Dinas": ["Bacawan","Benuatan","Beray","Dongos","Guinicolalay","Kinacap","Legarda 2","Legarda 3","Legarda 1","Lucoban","Lower Dimaya","Ludiong","East Migpulao","West Migpulao","Nangka","Ignacio Garrata","Old Mirapao","Poblacion","Proper Dimaya","Sagacad","Sambulawan","San Isidro","Sumpotan","Songayan","Tarakan","Upper Dimaya","Upper Sibul","Pisa-an","Don Jose","Nian"],
+  "Dumalinao": ["Bag-ong Misamis","Baga","Bag-ong Silao","Baloboan","Banta-ao","Bibilik","Calingayan","Camalig","Camanga","Cuatro-cuatro","Locuban","Malasik","Mama","Matab-ang","Mecolong","Metokong","Motosawa","Pag-asa","Paglaum","Pantad","Piniglibano","Rebokon","San Agustin","Sibucao","Sumadat","Tikwas","Tina","Tubo-Pait","Upper Dumalinao"],
+  "Dumingag": ["Anonang","Bag-ong Valencia","Bucayan","Calumanggi","Caridad","Danlugan","Datu Totocan","Dilud","Ditulan","Dulian","Dulop","Guintananan","Guitran","Gumpingan","La Fortuna","Libertad","Licabang","Lipawan","Lower Landing","Lower Timonan","Macasing","Mahayahay","Malagalad","Manlabay","Maralag","Marangan","New Basak","Bagong Kauswagan","Saad","Salvador","San Pablo","San Pedro","San Vicente","Senote","Sinonok","Sunop","Tagun","Tamurayan","Upper Landing","Upper Timonan"],
+  "Labangan": ["Bagong Silang","Dapiwak","Labangon","San Juan","Canibongan","Kumalarang","Bogayo","Bolisong","Bualan","Boyugan East","Boyugan West","Diplo","Gawil","Gusom","Kitaan Dagat","Limamawan","Mahayahay","Pangi","Poblacion","Picanan","Salagmanok","Secade","Suminalum","Lantawan","Labangan","Bagalupa","Balimbingan","Binayan","Bokong","Bulanit","Cogonan","Dalapang","Dipaya","Langapod","Lantian","Lower Campo Islam","Lower Pulacan","New Labangan","Noboran","Old Labangan","San Isidro","Santa Cruz","Tapodoc","Tawagan Norte","Upper Campo Islam","Upper Pulacan"],
+  "Lapuyan": ["Combo","Dimasangca","Lower Sang-an","Upper Sang-an","Lapuyan","Bulawan","Carpoc","Danganan","Dansal","Dumara","Linokmadalum","Luanan","Lubosan","Mahalingeb","Mandeg","Maralag","Maruing","Molum","Pampang","Pantad","Pingalay","Salambuyan","San Jose","Sayog","Tabon","Talabob","Tiguha","Tininghalang","Tipasan","Tugaya","Poblacion"],
+  "Margosatubig": ["Mahayag","Bag-ong Balamban","Bag-ong Dalaguete","Marabanan","Boniao","Delusom","Diwan","Guripan","Kaangayan","Kabuhi","Lourmah","Lower Salug Daku","Lower Santo Niño","Sicpao","Malubo","Manguiles","Panagaan","Paraiso","Pedagan","Poblacion","Pugwan","San Isidro","San Jose","San Vicente","Santa Cruz","Tuboran","Tumapic","Upper Salug Daku","Upper Santo Niño","Tulan"],
+  "Midsalip": ["Balintawak","Bularong","Kalian","Kolot","Digon","Guinimanan","Igat Island","Limamawan","Limbatong","Lumbog","Poblacion","Sagua","Talanusa","Tiguian","Tulapok","Magahis","Josefina"],
+  "Pagadian City": ["Alegria","Balangasan","Balintawak","Baloyboan","Banale","Bogo","Bomba","Buenavista","Bulatok","Bulawan","Danlugan","Dao","Datagan","Deborok","Ditoray","Gatas","Gubac","Gubang","Kagawasan","Kahayagan","Kalasan","La Suerte","Lala","Lapidian","Lenienza","Lizon Valley","Lourdes","Lower Sibatang","Lumad","Macasing","Manga","Muricay","Napolan","Palpalan","Pedulonan","Poloyagan","San Francisco","San Jose","San Pedro","Santa Lucia","Santiago","Tawagan Sur","Tiguma","Tuburan","Tulawas","Tulangan","Upper Sibatang","White Beach","Kawit","Lumbia","Santa Maria","Santo Niño","Dampalan","Dumagoc","Ramon Magsaysay","Bagong Opon","Bambong Daku","Bambong Diut","Bobongan","Campo IV","Campo V","Caniangan","Dipalusan","Eastern Bobongan","Esperanza","Gapasan","Katipunan","Kauswagan","Lower Sambulawan","Mabini","Magsaysay","Malating","Paradise","Pasingkalan","Poblacion","San Fernando","Santo Rosario","Sapa Anding","Sinaguing","Switch","Upper Laperian","Wakat","San Miguel","Betinan","Bulawan","Calube","Concepcion","Dao-an","Dumalian","Fatima","Langilan","Lantawan","Laperian","Libuganan","Limonan","Mati","Ocapan","Poblacion","San Isidro","Sayog","Tapian","San Pablo"],
+  "Tukuran": ["Bag-ong Misamis","Bubual","Buton","Culasian","Daplayan","Kalilangan","Kapamanok","Kondum","Lumbayao","Mabuhay","Marcos Village","Miasin","Molansong","Pantad","Pao","Payag","Poblacion","Pongapong","Sagasan","Sacbulan","Senior","Songgoy","Tandubuay","Ticala Island","Taniapan","Tubo-pait","Villakapa","San Juan","Tabina","Abong-abong","Baganian","Baya-baya","Capisan","Concepcion","Culabay","Lumbia","Mabuhay","Malim","Manikaan","New Oroquieta","Poblacion","San Francisco","Tultolan","Doña Josefina","Tambulig","Alang-alang","Bag-ong Kauswagan","Bag-ong Tabogon","Balugo","Fabian","Cabgan","Calolot","Dimalinao","Gabunon","Happy Valley","Libato","Limamawan","Lower Liasan","Lower Lodiong","Lower Tiparak","Lower Usogan","Maya-maya","New Village","Pelocoban","Riverside","Sagrada Familia","San Jose","Sumalig","Tuluan","Tungawan","Upper Liason","Upper Lodiong","Upper Tiparak","Angeles","Kapalaran","San Vicente","Tukuran","Alindahaw","Baclay","Balimbingan","Buenasuerte","Camanga","Curvada","Laperian","Libertad","Lower Bayao","Luy-a","Manilan","Manlayag","Militar","Navalan","Panduma Senior","Sambulawan","San Antonio","San Carlos","Santo Niño","Santo Rosario","Sugod","Tabuan","Tagulo","Tinotungan","Upper Bayao","Lakewood","Baking","Bagong Kahayag","Biswangan","Bululawan","Dagum","Gasa","Gatub","Poblacion","Lukuan","Matalang","Sapang Pinoles","Sebuguey","Tiwales","Tubod","Josefina","Bogo Calabat","Dawa","Ebarle","Upper Bagong Tudela","Leonardo","Litapan","Lower Bagong Tudela","Mansanas","Moradji","Nemeño","Nopulan","Sebukang","Tagaytay Hill","Gumahan","Pitogo","Balabawan","Balong-balong","Colojo","Liasan","Liguac","Limbayan","Lower Paniki-an","Matin-ao","Panubigan","Poblacion","Punta Flecha","Sugbay Dos","Tongao","Upper Paniki-an","San Isidro","Sominot"],
+  "Zamboanga City": ["Arena Blanco","Ayala","Baliwasan","Baluno","Boalan","Bolong","Buenavista","Bunguiao","Busay","Cabaluay","Cabatangan","Cacao","Calabasa","Calarian","Campo Islam","Canelar","Cawit","Culianan","Curuan","Dita","Divisoria","Dulian (Upper Bunguiao)","Dulian (Upper Pasonanca)","Guisao","Guiwan","La Paz","Labuan","Lamisahan","Landang Gua","Landang Laum","Lanzones","Lapakan","Latuan","Limaong","Limpapa","Lubigan","Lumayang","Lumbangan","Lunzuran","Maasin","Malagutay","Mampang","Manalipa","Mangusu","Manicahan","Mariki","Mercedes","Muti","Pamucutan","Pangapuyan","Panubigan","Pasilmanta","Pasonanca","Patalon","Barangay Zone I","Barangay Zone II","Barangay Zone III","Barangay Zone IV","Putik","Quiniput","Recodo","Rio Hondo","Salaan","San Jose Cawa-cawa","San Jose Gusu","San Roque","Sangali","Santa Barbara","Santa Catalina","Santa Maria","Santo Niño","Sibulao","Sinubung","Sinunoc","Tagasilay","Taguiti","Talabaan","Talisayan","Talon-talon","Taluksangay","Tetuan","Tictapul","Tigbalabag","Tigtabon","Tolosa","Tugbungan","Tulungatung","Tumaga","Tumalutab","Tumitus","Vitali","Capisan","Camino Nuevo","Licomo","Kasanyangan","Pasobolong","Victoria","Zambowood"]
+}
+,
+  "Basilan": {
+  "City of Lamitan": ["Arco","Ba-as","Baimbing","Balagtasan","Balas","Balobo","Bato",    "Boheyakan","Buahan","Boheibu","Bohesapa","Bulingan","Cabobo",    "Campo Uno","Colonia","Calugusan","Kulay Bato","Limo-ok","Lo-ok",
+    "Lumuton","Luksumbang","Malo-ong Canal","Malo-ong San Jose",    "Parangbasak","Santa Clara","Tandong Ahas","Tumakid","Ubit",    "Bohebessey","Baungos","Danit-Puntocan","Sabong","Sengal",
+    "Ulame","Bohenange","Boheyawas","Bulanting","Lebbuh","Maganda",    "Malakas","Maligaya","Malinis","Matatag","Matibay","Simbangon"
+  ],
+  "Lantawan": [
+    "Atong-atong","Baungis","Bulanza","Lantawan Proper",    "Lower Manggas","Matarling","Matikang","Tairan",    "Upper Manggas","Bagbagon","Bulan-bulan","Suba-an",
+    "Lower Bañas","Upper Bañas","Calugusan","Canibungan",    "Landugan","Lawila","Lawi-lawi","Pamucalin",    "Switch Yakal","Paniongan","Luuk-Maluha",    "Calayan","Parian-Baunoh"
+  ],
+  "Maluso": [
+    "Abong-Abong","Batungal","Calang Canas","Guanan North",    "Guanan South","Limbubong","Mahayahay Lower",    "Muslim Area","Port Holland Zone I Pob.",    "Port Holland Zone II Pob.","Port Holland Zone III Pob.",
+    "Port Holland Zone IV","Townsite","Taberlongan",    "Fuente Maluso","Tamuk","Tubigan","Mahayahay Upper",    "Port Holland Zone V","Upper Garlayan"
+  ],
+  "Sumisip": [
+    "Bacung","Benembengan Lower","Buli-buli","Cabcaban",
+    "Guiong","Manaul","Mangal","Sumisip Central",
+    "Tumahubong","Libug","Tongsengal","Baiwas","Basak",
+    "Cabengbeng Lower","Cabengbeng Upper","Luuk-Bait",
+    "Mahatalang","Benembengan Upper","Bohe-languyan",
+    "Ettub-ettub","Kaum-Air","Limbocandis","Lukketon",
+    "Marang","Mebak","Sahaya Bohe Bato","Sapah Bulak",
+    "Tikus","Kaumpamatsakem"
+  ],
+  "Tipo-Tipo": [
+    "Badja","Bohebaca","Bohelebung","Lagayas","Limbo-Upas",
+    "Tipo-tipo Proper","Baguindan","Banah","Bohe-Tambak",
+    "Silangkum","Bangcuang","Tuburan","Lahi-lahi",
+    "Sinulatan","Bohetambis","Duga-a","Mahawid",
+    "Lower Sinangkapan","Tablas Usew","Calut",
+    "Katipunan","Lower Tablas"
+  ],
+  "Akbar": [
+    "Caddayan","Linongan","Lower Bato-bato","Mangalut",
+    "Manguso","Paguengan","Semut","Upper Bato-bato",
+    "Upper Sinangkapan"
+  ],
+  "Al-Barka": [
+    "Apil-apil","Bato-bato","Bohe-Piang","Bucalao",
+    "Cambug","Danapah","Guinanta","Kailih","Kinukutan",
+    "Kuhon","Kuhon Lennuh","Linuan","Lookbisaya",
+    "Macalang","Magcawa","Sangkahan"
+  ],
+  "Hadji Mohammad Ajul": [
+    "Basakan","Buton","Candiis","Langil","Langong",
+    "Languyan","Pintasan","Seronggon","Sibago",
+    "Sulutan Matangal","Tuburan Proper"
+  ],
+  "Ungkaya Pukan": [
+    "Amaloy","Bohe-Pahuh","Bohe-Suyak","Cabangalan",
+    "Danit","Kamamburingan","Matata","Materling",
+    "Pipil","Sungkayut","Tongbato","Ulitan"
+  ],
+  "Hadji Muhtamad": [
+    "Baluk-baluk","Dasalan","Lubukan","Luukbongsod",
+    "Mananggal","Palahangan","Panducan",
+    "Sangbay Big","Sangbay Small","Tausan"
+  ],
+  "Tabuan-Lasa": [
+    "Babag","Balanting","Boloh-boloh","Bukut-Umus",
+    "Kaumpurnah","Lanawan","Pisak-pisak","Saluping",
+    "Suligan","Sulloh","Tambulig Buton","Tong-Umus"
+  ],
+  "City of Isabela": [
+    "Aguada","Balatanay","Baluno","Begang","Binuangan",
+    "Busay","Cabunbata","Calvario","Carbon","Diki",
+    "Isabela Eastside","Isabela Proper",
+    "Dona Ramona T. Alano","Kapatagan Grande",
+    "Kaumpurnah Zone I","Kaumpurnah Zone II",
+    "Kaumpurnah Zone III","Kumalarang","La Piedad",
+    "Lampinigan","Lanote","Lukbuton","Lumbang",
+    "Makiri","Maligue","Marang-marang","Marketsite",
+    "Menzi","Panigayan","Panunsulan","Port Area",
+    "Riverside","San Rafael","Santa Barbara",
+    "Santa Cruz","Seaside","Sumagdang",
+    "Sunrise Village","Tabiawan","Tabuk",
+    "Timpul","Kapayawan","Masula",
+    "Small Kapatagan","Tampalan"
+  ]
+}
+,
+  "Tawi-Tawi": {
+    "Panglima Sugala": ["Balimbing Proper","Batu-batu","Buan","Dungon","Luuk Buntal","Parangan","Tabunan","Tungbangkaw","Bauno Garing","Belatan Halu","Karaha","Kulape","Liyaburan","Magsaggaw","Malacca","Sumangday","Tundon"],
+    "Bongao": ["Ipil","Kamagong","Karungdong","Lakit Lakit","Lamion","Lapid Lapid","Lato Lato","Luuk Pandan","Luuk Tulay","Malassa","Mandulan","Masantong","Montay Montay","Pababag","Pagasinan","Pahut","Pakias","Paniongan","Pasiagan","Bongao Poblacion","Sanga-sanga","Silubog","Simandagit","Sumangat","Tarawakan","Tongsinah","Tubig Basag","Ungus-ungus","Lagasan","Nalil","Pagatpat","Pag-asa","Tubig Tanah","Tubig-Boh","Tubig-Mampallam"],
+    "Mapun": ["Boki","Duhul Batu","Kompang","Lupa Pula","Guppah","Mahalo","Pawan","Sikub","Tabulian","Tanduan","Umus Mataha","Erok-erok","Liyubud","Lubbak Parang","Sapa"],
+    "Simunul": ["Bakong","Manuk Mangkaw","Mongkay","Tampakan","Tonggosong","Tubig Indangan","Ubol","Doh-Tong","Luuk Datan","Maruwa","Pagasinan","Panglima Mastul","Sukah-Bulan","Timundon","Bagid*"],
+    "Sitangkai": ["South Larap","Sitangkai Poblacion","Tongmageng","Tongusong","Datu Baguinda Putih","Imam Sapie","North Larap","Panglima Alari","Sipangkot"],
+    "South Ubian": ["Babagan","Bengkol","Bintawlan","Bohe","Bubuan","Bunay Bunay Tong","Bunay Bunay Lookan","Bunay Bunay Center","Lahad Dampong","East Talisay","Nunuk","Laitan","Lambi-lambian","Laud","Likud Tabawan","Nusa-nusa","Nusa","Pampang","Putat","Sollogan","Talisay","Tampakan Dampong","Tinda-tindahan","Tong Tampakan","Tubig Dayang Center","Tubig Dayang Riverside","Tubig Dayang","Tukkai","Unas-unas","Likud Dampong","Tangngah-Tabawan","Tandubas","Baliungan","Kakoong","Kepeng","Lahay-lahay","Naungan","Sallangan","Sapa","Silantup","Tapian","Tongbangkaw","Tangngah","Ballak","Butun","Himbah","Kalang-kalang","Salamat","Sibakloon","Tandubato","Tapian Sukah","Taruk"],
+    "Turtle Islands": ["Taganak Poblacion","Likud Bakkao"],
+    "Languyan": ["Bakong","Bas-bas Proper","Basnunuk","Darussalam","Languyan Proper","Maraning","Simalak","Tuhog-tuhog","Tumahubong","Tumbagaan","Parang Pantay","Adnin","Bakaw-bakaw","BasLikud","Jakarta","Kalupag","Kiniktal","Marang-marang","Sikullis","Tubig Dakula","Sapa-Sapa","Baldatal Islam","Lookan Banaran","Tonggusong Banaran","Butun","Dalo-dalo","Palate Gadjaminah","Kohec","Latuan","Lakit-lakit","Tangngah Sapa-Sapa","Tabunan Likud Sikubong","Malanta","Mantabuan Tabunan","Sapa-sapa","Tapian Bohe North","Look Natuh","Lookan Latuan","Nunuk Likud Sikubong","Pamasan","Sapaat","Sukah-sukah","Tapian Bohe South","Tup-tup Banaran"],
+    "Sibutu": ["Ambulong Sapal","Datu Amilhamja Jaafar","Hadji Imam Bidin","Hadji Mohtar Sulayman","Hadji Taha","Imam Hadji Mohammad","Ligayan","Nunukan","Sheik Makdum","Sibutu"],
+    "Talisay": ["Tandu Banak","Taungoh","Tongehat","Tongsibalo","Ungus-ungus"]
+  },
+   "Zamboanga Sibugay": {
+    "Alicia": ["Alegria","Milagrosa","Bella","Calades","Dawa-dawa","Gulayon","Ilisan","Kawayan","Kauswagan","La Paz","Lambuyogan","Lapirawan","Litayon","Lutiman","Naga-naga","Pandan-pandan","Payongan","Poblacion","Santa Maria","Santo Niño","Talaptap","Tampalan","Tandiong Muslim","Timbang-timbang","Bagong Buhay","Concepcion","Kapatagan"],
+    "Buug": ["Basalem","Bawang","Bulaan","Compostela","Del Monte","Guitom","Guminta","Labrador","Lantawan","Mabuhay","Maganay","Manlin","Muyo","Pamintayan","Poblacion","Talamimi","Villacastor"]
+    
+  },
+  "Sulu": {
+    "Indanan": [
+    "Adjid","Bangalan","Bato-bato","Buanza","Bud-Taran","Bunut","Jati-Tunggal",
+    "Kabbon Maas","Kagay","Kajatian","Kan Islam","Kandang Tukay","Karawan",
+    "Katian","Kuppong","Lambayong","Langpas","Licup","Malimbaya","Manggis",
+    "Manilop","Paligue","Panabuan","Pasil","Poblacion","Sapah Malaum",
+    "Panglima Misuari","Sionogan","Tagbak","Timbangan","Tubig Dakulah",
+    "Tubig Parang","Tumantangis","Sawaki"
+  ],
+  "Jolo": [
+    "Alat","Asturias","Bus-bus","Chinese Pier","San Raymundo",
+    "Takut-takut","Tulay","Walled City"
+  ],
+  "Kalingalan Caluang": [
+    "Kambing","Kanlagay","Pang","Pangdan Pangdan","Pitogo",
+    "Karungdong","Tunggol","Masjid Bayle","Masjid Punjungan"
+  ],
+  "Luuk": [
+    "Bual","Kan-Bulak","Kan-Mindus","Lambago","Lianutan","Lingah",
+    "Mananti","Tubig-Puti","Tandu-Bato","Tulayan Island",
+    "Guimbaun","Niog-niog"
+  ],
+  "Maimbung": [
+    "Anak Jati","Bato Ugis","Bualo Lahi","Bualo Lipid","Bulabog",
+    "Ratag Limbon","Duhol Kabbon","Gulangan","Ipil","Kandang",
+    "Kapok-Punggol","Kulasi","Labah","Lagasan Asibih","Lantong",
+    "Laud Kulasi","Laum Maimbung","Lunggang","Lower Tambaking",
+    "Lapa","Matatal","Patao","Poblacion","Tabu-Bato",
+    "Tandu Patong","Tubig-Samin","Upper Tambaking"
+  ],
+  "Hadji Panglima Tahil": [
+    "Bubuan","Kabuukan","Pag-asinan","Bangas","Teomabal"
+  ],
+  "Old Panamao": [
+    "Asin","Bakud","Bangday","Baunoh","Bitanag","Bud Seit",
+    "Bulangsi","Datag","Kamalig","Kan Ukol","Kan Asaali",
+    "Kan-Dayok","Kan-Sipat","Kawasan","Kulay-kulay","Lakit",
+    "Lunggang","Parang","Lower Patibulan","Upper Patibulan",
+    "Pugad Manaul","Puhagan","Seit Higad","Seit Lake","Su-uh",
+    "Tabu Manuk","Tandu-tandu","Tayungan","Tinah",
+    "Tubig Gantang","Tubig Jati"
+  ],
+  "Pangutaran": [
+    "Alu Bunah","Bangkilay","Kawitan","Kehi Niog","Lantong Babag",
+    "Lumah Dapdap","Pandan Niog","Panducan","Panitikan",
+    "Patutol","Simbahan","Se-ipang","Suang Bunah",
+    "Tonggasang","Tubig Nonok","Tubig Sallang"
+  ],
+  "Parang": [
+    "Kaha","Alu Pangkoh","Bagsak","Bawisan","Biid","Bukid",
+    "Buli Bawang","Buton","Buton Mahablo","Danapa",
+    "Duyan Kabao","Gimba Lagasan","Kahoy Sinah","Kanaway",
+    "Kutah Sairap","Lagasan Higad","Laum Buwahan",
+    "Laum Suwah","Alu Layag-Layag","Liang","Linuho",
+    "Lipunos","Lungan Gitong","Lumbaan Mahaba","Lupa Abu",
+    "Nonokan","Paugan","Payuhan","Piyahan","Poblacion",
+    "Saldang","Sampunay","Silangkan","Taingting",
+    "Tikong","Tukay","Tumangas","Wanni Piyanjihan",
+    "Lanao Dakula","Lower Sampunay"
+  ],
+  "Pata": [
+    "Andalan","Daungdong","Kamawi","Kanjarang","Kayawan",
+    "Kiput","Likud","Luuk-tulay","Niog-niog","Patian",
+    "Pisak-pisak","Saimbangon","Sangkap","Timuddas"
+  ],
+  "Patikul": [
+    "Anuling","Bakong","Bangkal","Bonbon","Buhanginan",
+    "Bungkaung","Danag","Igasan","Kabbon Takas",
+    "Kadday Mampallam","Kan Ague","Kaunayan","Langhub",
+    "Latih","Liang","Maligay","Mauboh","Pangdanon",
+    "Panglayahan","Pansul","Patikul Higad","Sandah",
+    "Taglibi","Tandu-Bagua","Tanum","Taung","Timpok",
+    "Tugas","Umangay","Gandasuli"
+  ],
+  "Siasi": [
+    "Bakud","Buan","Bulansing Tara","Bulihkullul","Campo Islam",
+    "Poblacion","Duggo","Duhol Tara","East Kungtad",
+    "East Sisangat","Ipil","Jambangan","Kabubu","Kong-Kong Laminusa",
+    "Kud-kud","Kungtad West","Luuk Laminusa","Latung",
+    "Luuk Tara","Manta","Minapan","Nipa-nipa","North Laud",
+    "North Manta","North Musu Laud","North Silumpak",
+    "Punungan","Pislong","Ratag","Sablay","Sarukot",
+    "Siburi","Singko","Siolakan","Siundoh","Siowing",
+    "Sipanding","Sisangat","South Musu Laud",
+    "South Silumpak","Southwestern Bulikullul",
+    "Subah Buaya","Tampakan Laminusa","Tengah Laminusa",
+    "Tong Laminusa","Tong-tong","Tonglabah",
+    "Tubig Kutah","Tulling","Puukan Laminusa"
+  ],
+  "Talipao": [
+    "Andalan","Bagsak","Bandang","Bilaan","Bud Bunga",
+    "Buntod","Buroh","Dalih","Gata","Kabatuhan Tiis",
+    "Kabungkol","Kagay","Kahawa","Kandaga","Kanlibot",
+    "Kiutaan","Kuhaw","Kulamboh","Kuttong","Lagtoh",
+    "Lambanah","Liban","Liu-Bud Pantao","Lower Binuang",
+    "Lower Kamuntayan","Lower Laus","Lower Sinumaan",
+    "Lower Talipao","Lumbayao","Lumping Pigih Daho",
+    "Lungkiaban","Mabahay","Mahala","Mampallam",
+    "Marsada","Mauboh","Mungit-mungit","Niog-Sangahan",
+    "Pantao","Samak","Talipao Proper","Tampakan",
+    "Tiis","Tinggah","Tubod","Tuyang",
+    "Upper Kamuntayan","Upper Laus","Upper Sinumaan",
+    "Upper Talipao","Kabatuhan Bilaan","Upper Binuang"
+  ],
+  "Tapul": [
+    "Banting","Hawan","Alu-Kabingaan","Kalang",
+    "Kamaunggi","Kanmangon","Kanaway","Kaumpang",
+    "Pagatpat","Pangdan","Puok","Sayli",
+    "Sumambat","Tangkapaan","Tulakan"
+  ],
+  "Tongkil": [
+    "Bakkaan","Bangalaw","Danao","Dungon","Kahikukuk",
+    "Luuk","North Paarol","Sigumbal","South Paarol",
+    "Tabialan","Tainga-Bakkao","Tambun-bun",
+    "Tinutungan","Tattalan"
+  ],
+  "Panglima Estino": [
+    "Gagguil","Gata-gata","Kamih-Pungud",
+    "Lihbug Kabaw","Lubuk-lubuk","Pandakan",
+    "Punay","Tiptipon","Jinggan","Likbah",
+    "Marsada","Paiksa"
+  ],
+  "Lugus": [
+    "Alu Bus-Bus","Alu-Duyong","Bas Lugus",
+    "Gapas Rugasan","Gapas Tubig Tuwak",
+    "Huwit-huwit Proper","Huwit-huwit Bas Nonok",
+    "Kutah Parang","Laha","Larap",
+    "Lugus Proper","Mangkallay","Mantan",
+    "Pait","Parian Kayawan","Sibul","Tingkangan"
+  ],
+  "Pandami": [
+    "Baligtang","Bud Sibaud","Hambilan",
+    "Kabbon","Lahi","Lapak","Malanta",
+    "Mamanok","North Manubul","Parian Dakula",
+    "Sibaud Proper","Siganggang","South Manubul",
+    "Suba-suba","Tenga Manubul","Laud Sibaud"
+  ],
+  "Omar": [
+    "Andalan","Angilan","Capual Island",
+    "Huwit-huwit","Lahing-Lahing",
+    "Niangkaan","Sucuban","Tangkuan"
+  ]
+}
+   
+  }
+
+  
+
+
+  
+  
+  
+ 
+
